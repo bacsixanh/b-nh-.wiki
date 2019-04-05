@@ -43,3 +43,4 @@ Các biện pháp phòng bệnh chủ yếu vẫn là phòng không đặc hiệ
 - Cách ly trẻ ngay khi phát hiện triệu chứng sớm nhất và đặc biệt trong tuần đầu của bệnh.
 
 - Tăng cường dinh dưỡng nhằm nâng cao sức đề kháng cho trẻ.
+#taychanmieng #bacssixanh
